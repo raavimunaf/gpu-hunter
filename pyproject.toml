@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gpu-hunter"
+version = "0.1.0"
+description = "Hunt >=16GB NVIDIA CUDA GPUs (consumer, workstation, data-center & full rigs) on Facebook Marketplace & OLX sorted by VRAM per price, with description-verified scam & dead-card detection via BrowserMCP."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Raavi Munaf" }]
+keywords = ["cuda", "nvidia", "gpu", "vram", "local-llm", "browsermcp", "mcp", "olx", "facebook-marketplace", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX :: Linux",
+  "Operating System :: MacOS",
+  "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+gpu-hunter = "gpu_hunter.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/raavimunaf/gpu-hunter"
+Repository = "https://github.com/raavimunaf/gpu-hunter"
+
+[tool.setuptools.packages.find]
+include = ["gpu_hunter*"]
